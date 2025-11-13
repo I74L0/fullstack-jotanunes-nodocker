@@ -1,0 +1,375 @@
+{
+  "prefacioData": {
+    "nome": "",
+    "estado": "",
+    "cidade": "",
+    "texto": ""
+  },
+  "unidadesData": [
+    {
+      "id": "1.",
+      "nome": "Sala de Estar/ Jantar",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Porcelanato ou laminado", "status": true },
+        { "item": "Parede", "descricao": "Pintura PVA látex branco sobre gesso ou massa de regularização PVA.", "status": true },
+        { "item": "Teto", "descricao": "Pintura PVA látex branco sobre gesso ou massa de regularização PVA.", "status": true },
+        { "item": "Rodapé", "descricao": "Porcelanato ou Laminado, h= 5cm", "status": true },
+        { "item": "Soleira", "descricao": "Mármore ou granito.", "status": true },
+        { "item": "Peitoril", "descricao": "Metálico", "status": true },
+        { "item": "Esquadria", "descricao": "Alumínio pintado de branco", "status": true },
+        { "item": "Vidro", "descricao": "Liso incolor.", "status": true },
+        { "item": "Porta", "descricao": "Porta semi–ôca comum pintada c/ esmalte sintético.", "status": true },
+        { "item": "Ferragem", "descricao": "Acabamento cromado.", "status": true },
+        { "item": "Inst. Elétrica", "descricao": "Pontos de luz no teto, tomadas de corrente e interruptores", "status": true },
+        { "item": "Inst. Comunic.", "descricao": "Pontos secos de comunicação e de antena de TV.", "status": true }
+      ]
+    },
+    {
+      "id": "2.",
+      "nome": "Circulação",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Porcelanato ou laminado", "status": true },
+        { "item": "Parede", "descricao": "Pintura PVA látex branco sobre gesso ou massa de regularização PVA.", "status": true },
+        { "item": "Teto", "descricao": "Pintura PVA látex branco sobre gesso ou massa de regularização PVA.", "status": true },
+        { "item": "Rodapé", "descricao": "Porcelanato ou Laminado, h= 5cm", "status": true },
+        { "item": "Inst. Elétrica", "descricao": "Pontos de luz no teto, tomadas de corrente e interruptores", "status": true }
+      ]
+    },
+    {
+      "id": "3.",
+      "nome": "Quarto e Suíte",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Porcelanato ou laminado.", "status": true },
+        { "item": "Parede", "descricao": "Pintura PVA látex branco sobre gesso ou massa de regularização PVA.", "status": true },
+        { "item": "Teto", "descricao": "Pintura PVA látex branco sobre gesso ou massa de regularização PVA.", "status": true },
+        { "item": "Rodapé", "descricao": "Porcelanato ou Laminado, h= 5cm.", "status": true },
+        { "item": "Soleira", "descricao": "Mármore ou granito.", "status": true },
+        { "item": "Peitoril", "descricao": "Metálico.", "status": true },
+        { "item": "Esquadria", "descricao": "Alumínio pintado de branco.", "status": true },
+        { "item": "Vidro", "descricao": "Liso incolor.", "status": true },
+        { "item": "Porta", "descricao": "Porta semi–ôca comum pintada c/ esmalte sintético.", "status": true },
+        { "item": "Ferragem", "descricao": "Acabamento cromado.", "status": true },
+        { "item": "Inst. Elétrica", "descricao": "Pontos de luz no teto, tomadas de corrente e interruptores.", "status": true },
+        { "item": "Inst. Comunic.", "descricao": "Pontos secos de comunicação e de antena de TV.", "status": true },
+        { "item": "Ar Condicionado", "descricao": "Infraestrutura para high wall com condensadora axial.", "status": true }
+      ]
+    },
+    {
+      "id": "4.",
+      "nome": "Sanitário/ Lavabo",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Cerâmica.", "status": true },
+        { "item": "Parede", "descricao": "Cerâmica até o teto.", "status": true },
+        { "item": "Teto", "descricao": "Forro de gesso.", "status": true },
+        { "item": "Filete", "descricao": "Mármore ou granito L=3,5cm.", "status": true },
+        { "item": "Cordão de Box", "descricao": "Mármore ou granito.", "status": true },
+        { "item": "Bancada", "descricao": "Em mármore ou granito com cuba em louça cor branca", "status": true },
+        { "item": "Porta", "descricao": "Porta semi-oca comum pintura c/ esmalte sintético.", "status": true },
+        { "item": "Peitoril", "descricao": "Metálico.", "status": true },
+        { "item": "Ferragem", "descricao": "Acabamento cromado.", "status": true },
+        { "item": "Esquadria", "descricao": "Alumínio pintado de branco.", "status": true },
+        { "item": "Vidro", "descricao": "Pontilhado Incolor.", "status": true },
+        { "item": "Metal Sanitário", "descricao": "Torneira para lavatório, registro de gaveta e registro de pressão com acabamento cromado .", "status": true },
+        { "item": "Louças", "descricao": "Vaso Sanitário com Caixa Acoplada em louça cor branca.", "status": true },
+        { "item": "Inst. Elétrica", "descricao": "Pontos de luz no teto, tomada de corrente e interruptor da Prime, Alumbra, Cemar ou Fame na cor branco.", "status": true },
+        { "item": "Inst. Hidráulica", "descricao": "Sifão em PVC, esgoto em PVC, rede de água fria e ducha higiênica em PEX.", "status": true }
+      ]
+    },
+    {
+      "id": "5.",
+      "nome": "Cozinha/ Área de Serviço",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Cerâmica.", "status": true },
+        { "item": "Parede", "descricao": "Cerâmica até o teto.", "status": true },
+        { "item": "Teto", "descricao": "Pintura látex PVA sobre gesso ou argamassa de regularização PVA.", "status": true },
+        { "item": "Filete", "descricao": "Mármore ou granito L=3,5cm.", "status": true },
+        { "item": "Bancada", "descricao": "Em mármore ou granito.", "status": true },
+        { "item": "Cuba", "descricao": "Inox.", "status": true },
+        { "item": "Peitoril", "descricao": "Metálico.", "status": true },
+        { "item": "Tanque", "descricao": "Louça cor branca.", "status": true },
+        { "item": "Esquadrias", "descricao": "Alumínio pintado de branco.", "status": true },
+        { "item": "Metais", "descricao": "Torneiras e registro de gaveta com acabamento cromado.", "status": true },
+        { "item": "Inst. Elétricas", "descricao": "Ponto de luz no teto, tomadas de corrente e interruptores.", "status": true },
+        { "item": "Inst. Hidráulica", "descricao": "Rede de água fria em PEX e esgoto em PVC", "status": true },
+        { "item": "Inst. Comunicação", "descricao": "Tubulação seca.", "status": true }
+      ]
+    },
+    {
+      "id": "6.",
+      "nome": "Área Técnica",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Em concreto desempolado.", "status": true },
+        { "item": "Parede", "descricao": "Textura acrílica.", "status": true },
+        { "item": "Teto", "descricao": "Pintura ou textura acrílica.", "status": true },
+        { "item": "Gradil", "descricao": "Em perfil metálico pintado de branco.", "status": true }
+      ]
+    },
+    {
+      "id": "7.",
+      "nome": "Varanda",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Porcelanato.", "status": true },
+        { "item": "Parede", "descricao": "Textura Acrílica ou Pastilha Cerâmica, conforme definido em projeto arquitetônico.", "status": true },
+        { "item": "Teto", "descricao": "Pintura PVA látex branco sobre gesso ou massa de regularização PVA ou Forro de gesso.", "status": true },
+        { "item": "Rodapé", "descricao": "Porcelanato ou Laminado, h=5cm.", "status": true },
+        { "item": "Porta", "descricao": "Alumínio pintado de branco com vidro liso.", "status": true },
+        { "item": "Inst. Elétrica", "descricao": "Ponto de luz no teto.", "status": true },
+        { "item": "Guarda Corpo", "descricao": "Em perfil metálico pintado de branco.", "status": true }
+      ]
+    },
+    {
+      "id": "8.",
+      "nome": "Garden",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Grama", "status": true },
+        { "item": "Gradil", "descricao": "Em perfil metálico pintado de branco.", "status": true }
+      ]
+    }
+  ],
+  "areacomumData": [
+    {
+      "id": "1.",
+      "nome": "Guarita",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Porcelanato", "status": true },
+        { "item": "Rodapé", "descricao": "Porcelanato, h-5cm", "status": false },
+        { "item": "Parede", "descricao": "Pintura PVA látex branco sobre gesso ou massa de regularização PVA", "status": true }
+      ]
+    },
+    {
+      "id": "2.",
+      "nome": "Salão de Festas Gourmet",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Porcelanato", "status": true },
+        { "item": "Rodapé", "descricao": "Porcelanato, h-5cm", "status": false },
+        { "item": "Parede", "descricao": "Pintura PVA látex branco", "status": true },
+        { "item": "Cozinha", "descricao": "Bancada em granito", "status": true }
+      ]
+    },
+    {
+      "id": "3.",
+      "nome": "Quiosques",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Churrasqueira", "descricao": "Aço inox", "status": true },
+        { "item": "Pia", "descricao": "Granito com cuba dupla", "status": true },
+        { "item": "Lixeira", "descricao": "Coletora de recicláveis", "status": false }
+      ]
+    },
+    {
+      "id": "4.",
+      "nome": "Copa Funcionários",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Pia", "descricao": "Aço inox com torneira", "status": true },
+        { "item": "Armário", "descricao": "MDF com acabamento", "status": false },
+        { "item": "Geladeira", "descricao": "Capacidade 300L", "status": true }
+      ]
+    },
+    {
+      "id": "5.",
+      "nome": "Salão de Festas",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Vinílico", "status": true },
+        { "item": "Iluminação", "descricao": "LED embutido", "status": true },
+        { "item": "Portas", "descricao": "Estandart em madeira", "status": false }
+      ]
+    },
+    {
+      "id": "6.",
+      "nome": "Brinquedoteca",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Emborrachado", "status": true },
+        { "item": "Brinquedos", "descricao": "Aprovados INMETRO", "status": true },
+        { "item": "Segurança", "descricao": "Proteções nas tomadas", "status": true }
+      ]
+    },
+    {
+      "id": "7.",
+      "nome": "Playground",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Emborrachado externo", "status": true },
+        { "item": "Estrutura", "descricao": "Metálica com pintura", "status": false },
+        { "item": "Cercas", "descricao": "Proteção perimetral", "status": true }
+      ]
+    },
+    {
+      "id": "8.",
+      "nome": "Piscina Adulto",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Tratamento", "descricao": "Cloração automática", "status": true },
+        { "item": "Bombeamento", "descricao": "Bomba 2HP", "status": true },
+        { "item": "Degraus", "descricao": "Antiaderente", "status": false }
+      ]
+    },
+    {
+      "id": "9.",
+      "nome": "Piscina Infantil",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Profundidade", "descricao": "0.6 m", "status": true },
+        { "item": "Brinquedos", "descricao": "Acessórios lúdicos", "status": false },
+        { "item": "Tratamento", "descricao": "Filtragem diária", "status": true }
+      ]
+    },
+    {
+      "id": "10.",
+      "nome": "Solarium",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Deck", "descricao": "Madeira tratada", "status": true },
+        { "item": "Espreguiçadeiras", "descricao": "Em sintético", "status": false },
+        { "item": "Guarda-sol", "descricao": "Estrutura metálica", "status": true }
+      ]
+    },
+    {
+      "id": "11.",
+      "nome": "Deck Molhado",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Revestimento", "descricao": "Antiderrapante", "status": true },
+        { "item": "Dreno", "descricao": "Sistema linear", "status": true },
+        { "item": "Corrimão", "descricao": "Inox", "status": false }
+      ]
+    },
+    {
+      "id": "12.",
+      "nome": "Sauna",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Forno", "descricao": "Elétrico 6kW", "status": true },
+        { "item": "Revestimento", "descricao": "Madeira nobre", "status": true },
+        { "item": "Ventilação", "descricao": "Exaustor", "status": false }
+      ]
+    },
+    {
+      "id": "13.",
+      "nome": "Academia",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Equipamentos", "descricao": "Esteira, bike, pesos", "status": true },
+        { "item": "Piso", "descricao": "Borracha técnica", "status": true },
+        { "item": "Ar-condicionado", "descricao": "Split 18.000 BTU", "status": false }
+      ]
+    },
+    {
+      "id": "14.",
+      "nome": "Quadra Poliesportiva",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Poliuretano", "status": true },
+        { "item": "Iluminação", "descricao": "Holofotes 500W", "status": false },
+        { "item": "Rede", "descricao": "Voleibol/Futebol", "status": true }
+      ]
+    },
+    {
+      "id": "15.",
+      "nome": "Espaço Pet",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Piso", "descricao": "Ladrilho técnico", "status": true },
+        { "item": "Bebedouro", "descricao": "Automático", "status": false },
+        { "item": "Cerca", "descricao": "Proteção perimetral", "status": true }
+      ]
+    },
+    {
+      "id": "16.",
+      "nome": "Bicicletário",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Suporte", "descricao": "Capacidade 20 bikes", "status": true },
+        { "item": "Cobertura", "descricao": "Policarbonato", "status": true },
+        { "item": "Iluminação", "descricao": "Sensor de presença", "status": false }
+      ]
+    },
+    {
+      "id": "17.",
+      "nome": "Vestiários",
+      "editando": false,
+      "aberto": false,
+      "items": [
+        { "item": "Chuveiro", "descricao": "Box e ducha", "status": true },
+        { "item": "Bancos", "descricao": "Madeira tratada", "status": true },
+        { "item": "Armários", "descricao": "Aço com fechadura", "status": false }
+      ]
+    }
+  ],
+  "materialData": [
+    {
+      "id": "1",
+      "nome": "Cerâmica",
+      "marcas": ["Incesa", "Portobello", "Arielle", "Tecnogres", "Pamesa", "Camelo Fior", "Biancogrês", "Pointer"]
+    },
+    {
+      "id": "2",
+      "nome": "Porcelanato",
+      "marcas": ["Portobello", "Arielle", "Tecnogres", "Pamesa", "Biancogrês", "Elizabeth", "Ceusa", "Pointer", "Villagres"]
+    },
+    {
+      "id": "3",
+      "nome": "Laminado",
+      "marcas": ["Eucatex", "Durafloor ou Espaçofloor"]
+    },
+    {
+      "id": "4",
+      "nome": "Esquadria",
+      "marcas": ["Esaf", "Alumasa", "Atlantica", "Ramassol ou Unicasa"]
+    },
+    {
+      "id": "5",
+      "nome": "Ferragem",
+      "marcas": ["Silvana", "Stam", "Arouca", "Soprano", "Aliança", "Imab"]
+    },
+    {
+      "id": "6",
+      "nome": "Instalação Elétrica",
+      "marcas": ["Alumbra", "Steck", "Ilumi", "Schneider", "Margirius ou Fame"]
+    },
+    {
+      "id": "7",
+      "nome": "Metal Sanitário",
+      "marcas": ["Forusi", "Deca", "Celite", "Fabrimar ou Docol"]
+    }
+  ],
+  "observacoesData": [
+    { "observacao": "" }
+  ]
+}

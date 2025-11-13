@@ -1,0 +1,301 @@
+/* container da página */
+.create-page {
+  font-family: Arial, sans-serif;
+  background: transparent;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Topbar */
+.topbar {
+  background: #fff;
+  height: 60px;
+  z-index: 1050;
+}
+
+/* Subbar */
+.subbar {
+  background: #f5f5f5;
+  height: 60px;
+  z-index: 1049;
+}
+
+.botao_criarProjeto{
+  width: 13%;
+}
+
+.barraPesquisa {
+  width: 70%;
+}
+
+.barraPesquisa input {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.barraPesquisa input:focus {
+  border-color: #BC1F1B;
+  box-shadow: 0 0 3px rgba(188, 31, 27, 0.4);
+  outline: none;
+}
+
+/* 🔹 Lista de sugestões */
+.autocomplete-list {
+  position: absolute;
+  top: 105%;
+  left: 0;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  max-height: 220px;
+  overflow-y: auto;
+  z-index: 9999;
+  margin-top: 4px;
+  padding: 0;
+  list-style: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.autocomplete-list li {
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  border-bottom: 1px solid #eee;
+}
+
+.autocomplete-list li:last-child {
+  border-bottom: none;
+}
+
+.autocomplete-list li:hover {
+  background: #f5f5f5;
+}
+
+/* Círculos */
+.circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.red { background: red; }
+.orange { background: orange; }
+.blue { background: blue; }
+.green { background: green; }
+
+/* Destaque quando círculo está ativo como filtro */
+.circle.active-filter {
+  transform: scale(1.1);
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.4);
+}
+
+.circle:hover {
+  transform: scale(1.1);
+}
+
+.filter {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.user-icon {
+  width: 35px;
+  height: 35px;
+  background: #122c33;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* Footer legenda */
+.legend {
+  background: #eee;
+  border-radius: 6px;
+  padding: 6px 12px;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.legend-circle {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.gap-custom {
+  gap: 15rem; /* ou o valor que quiser */
+}
+
+/* Conteúdo principal */
+.conteudoPrincipal{
+  display: flex;
+  margin: 0px;
+  padding: 0px;
+  height: 80%;
+}
+
+.ladoEsquerdo{
+  width: 14%;
+  background: linear-gradient(#BC1F1B, rgb(54.2139534884, 8.9395348837, 7.7860465116));
+}
+.centro{
+  width: 72%;
+}
+
+.header2{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0 0 1rem 1rem;
+  padding: 0;
+}
+
+.spanTitulo{
+  font-size: 1.4rem;
+  background-color: #d2d2d2;
+  padding: 0.4rem;
+  border-radius: 0 0 10px 10px;
+  width: 30%;
+  position: relative;
+  margin-left: -85px;
+}
+
+.ladoDireito{
+  width: 14%;
+  background: linear-gradient(#BC1F1B, rgb(54.2139534884, 8.9395348837, 7.7860465116));
+}
+
+.containerObras{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.3rem;
+}
+
+.obraItem {
+  display: flex;
+  justify-content: left;
+  gap: 5rem;
+  align-items: center;
+  background: linear-gradient(to left, #f3f3f3, #dedede);
+  padding: 0.6rem;
+}
+
+.tituloProjeto{
+  width: 20%;
+}
+
+.localizacaoProjeto{
+  margin: 0;
+  width: 40%;
+}
+
+.selecionar-referencia_container{
+  width: 0px;
+}
+
+/* Botão de fechar */
+.close-btn {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Conteúdo do modal */
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Botões do modal */
+.modal-btn {
+  border: 2px solid #555;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+
+/* Responsivo */
+@media (max-width: 1000px) {
+  .create-frame {
+    grid-template-columns: 0.5fr 1fr 0.5fr;
+  }
+  .create-frame .side {
+    display: none;
+  }
+  .create-frame .center-area {
+    padding: 16px;
+  }
+  .create-frame .center-area .center-inner {
+    padding: 16px;
+    max-width: 100%;
+  }
+  
+}
+
+/* Checkbox totalmente custom: remove aparência nativa e desenha o check */
+input.selecionar-referencia {
+  /* remove aparência nativa */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  /* caixa base */
+  width: 20px;
+  height: 20px;
+  border: 2px solid #8e9aa7;
+  border-radius: 6px;
+  background: #fff;
+  display: grid;
+  place-content: center;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: border-color .15s ease, background-color .15s ease, box-shadow .15s ease;
+}
+
+/* ícone do check desenhado com bordas */
+input.selecionar-referencia::after {
+  content: "";
+  width: 7px;
+  height: 11px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) scale(0.9);
+  opacity: 0;
+  transition: opacity .15s ease;
+}
+
+/* estados de interação */
+input.selecionar-referencia:hover {
+  border-color: #6b7785;
+}
+
+input.selecionar-referencia:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, .25);
+}
+
+/* marcado */
+input.selecionar-referencia:checked {
+  background: #0d6efd; /* cor do preenchimento */
+  border-color: #0d6efd;
+}
+
+input.selecionar-referencia:checked::after {
+  opacity: 1;
+}
